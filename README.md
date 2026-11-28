@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banpng" nbi
+<img src="docs/bang" nbi
 
 # 🧙 Potter Invisibility Cloak
 
