@@ -35,7 +35,7 @@
 
 | 👤 Without the cloak | 🫥 With the cloak |
 |:---:|:---:|
-| <img src="docs/before.png" width="320" alt="Before" /> | <img src="docs/after.png" width="320" alt="After" /> |
+| <img src="docs/before.png" width="320" alt="Before" /> | <img src="docs/after.png" width="320" alt="After" 
 
 ## 🪄 The Spell
 
