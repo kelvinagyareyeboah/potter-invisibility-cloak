@@ -29,7 +29,7 @@
 ## 🎬 Demo
 
 <!-- with a real GIF: walk into frame, rai pears. -->
-<div align="center">
+<di"center">
   <mo.gif" ak demo" width="80%" />
 </div>
 
