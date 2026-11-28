@@ -35,7 +35,7 @@
 
 | 👤 Witloak | 🫥 With the cloak |
 |:---:|:---:|
-| <img src="docs/before.png" width="320" src="docs/after.png" width="320" alt="A 
+| <img src="docs/before.p="320" src="docs/after.png" width="320" alt="A 
 
 ## 🪄 The Spell
 
