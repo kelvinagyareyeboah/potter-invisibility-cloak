@@ -28,7 +28,7 @@
 
 ## 🎬 Demo
 
-<!-- Replace with a real GIF: walk into frame, raise the green cloth, body disappears. -->
+<!-- Replace with a real GIF: walk into frame, rai green cloth, body disappears. -->
 <div align="center">
   <img src="dmo.gif" alt="Invlity cloak demo" width="80%" />
 </div>
