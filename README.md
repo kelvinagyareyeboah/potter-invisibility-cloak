@@ -33,7 +33,7 @@
   <mo.gif" ak demo" width="80%" />
 </div>
 
-| 👤 Without the cloak | 🫥 With the cloak |
+| 👤 Witloak | 🫥 With the cloak |
 |:---:|:---:|
 | <img src="docs/before.png" width="320" alt="Before" /> | <img src="docs/after.png" width="320" alt="A 
 
