@@ -1,7 +1,5 @@
 <div align="center">
-
-<
-
+  
 # 🧙 Potter Invisibility Cloak
 
 **Real-time invisibility with a green cloth, a webcam, and about 40 lines of Python.**
