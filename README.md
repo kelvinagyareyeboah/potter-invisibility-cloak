@@ -16,7 +16,7 @@
 
 <br />
 
-[🎬 Demo](#-demo
+[🎬 Demo](#-de
 [🪄 The Spell](#-the-spell) •
 [⚡ Quick Start](#-quick-start) •
 [🎛️ Tuning](#%EF%B8%8F-tuning-the-magic) •
