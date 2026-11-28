@@ -30,7 +30,7 @@
 
 <!-- with a real GIF: walk into frame, rai pears. -->
 <di"center">
-  <m demo" width="80%" />
+  <m idth="80%" />
 </div>
 
 | 👤 Witloak | 🫥 With the cloak |
