@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/bannepng" al"Poer Invisibi
+<img src="docs/banpng" al"Poer Invisibi
 
 # 🧙 Potter Invisibility Cloak
 
