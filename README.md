@@ -30,7 +30,7 @@
 
 <!-- Replace with a real GIF: walk into frame, raise the green cloth, body disappears. -->
 <div align="center">
-  <img src="docs/demo.gif" alt="Invisibility cloak demo" width="80%" />
+  <img src="docs/demo.gif" alt="Invlity cloak demo" width="80%" />
 </div>
 
 | 👤 Without the cloak | 🫥 With the cloak |
