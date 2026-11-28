@@ -30,7 +30,7 @@
 
 <!-- Replace with a real GIF: walk into frame, rai green cloth, body disappears. -->
 <div align="center">
-  <img src="dmo.gif" alt="Invlity cloak demo" width="80%" />
+  <img src="dmo.gif" ality cloak demo" width="80%" />
 </div>
 
 | 👤 Without the cloak | 🫥 With the cloak |
