@@ -28,7 +28,7 @@
 
 ## 🎬 Demo
 
-<!-- with a real GIF: walk into frame, rai green ody disappears. -->
+<!-- with a real GIF: walk into frame, rai pears. -->
 <div align="center">
   <img src="dmo.gif" ak demo" width="80%" />
 </div>
