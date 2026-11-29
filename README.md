@@ -30,7 +30,7 @@
 
 <!-- with a real GIF: wa into ame, rai pea -->
 <di"cent
-  <m idt
+  <m i
 | 👤 Witloak | 🫥 With t
 
 | <img src="docs/before.p="320" docs/aterng" width="320" alt
