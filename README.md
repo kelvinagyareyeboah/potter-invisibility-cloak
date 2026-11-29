@@ -30,7 +30,7 @@
 
 <!-- with a real GIF: walk into frame, rai pea -->
 <di"center">
-  <m idth="80%" />
+  <m idth="80%" /
 </
 | 👤 Witloak | 🫥 With the clo
 |:---:|
