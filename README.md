@@ -28,7 +28,7 @@
 
 ## 🎬 Demo
 
-<!-- with a real GIF: wa into frame, rai pea -->
+<!-- with a real GIF: wa into ame, rai pea -->
 <di"center
   <m idth="80%
 
