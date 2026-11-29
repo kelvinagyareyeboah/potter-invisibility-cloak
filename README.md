@@ -28,7 +28,7 @@
 
 ## 🎬 Demo
 
-<!-- with a real GIF: walk into frame, rai pears. -->
+<!-- with a real GIF: walk into frame, rai pea -->
 <di"center">
   <m idth="80%" />
 </
