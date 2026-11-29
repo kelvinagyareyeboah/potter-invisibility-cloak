@@ -32,7 +32,7 @@
 <di"center">
   <m idth="80%" /
 
-| 👤 Witloak | 🫥 With the clo
+| 👤 Witloak | 🫥 With the c
 |:---:|
 | <img src="docs/before.p="320" docs/aterng" width="320" alt="A 
 
