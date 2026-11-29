@@ -29,7 +29,7 @@
 ## 🎬 Demo
 
 <!-- with a real GIF: wa into frame, rai pea -->
-<di"center">
+<di"center
   <m idth="80%
 
 | 👤 Witloak | 🫥 With the c
