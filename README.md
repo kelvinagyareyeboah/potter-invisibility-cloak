@@ -34,7 +34,7 @@
 </
 | 👤 Witloak | 🫥 With the clo
 |:---:|
-| <img src="docs/before.p="320" docs/afterng" width="320" alt="A 
+| <img src="docs/before.p="320" docs/aterng" width="320" alt="A 
 
 ## 🪄 The Spell
 
