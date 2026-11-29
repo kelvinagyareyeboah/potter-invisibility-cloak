@@ -31,7 +31,7 @@
 <!-- with a real GIF: walk into frame, rai pea -->
 <di"center">
   <m idth="80%" /
-</
+
 | 👤 Witloak | 🫥 With the clo
 |:---:|
 | <img src="docs/before.p="320" docs/aterng" width="320" alt="A 
