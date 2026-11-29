@@ -30,7 +30,7 @@
 
 <!-- with a real GIF: wa into ame, rai pea -->
 <di"cent
-  <m idth="80%
+  <m idth="80
 
 | 👤 Witloak | 🫥 With the c
 |:---:|
