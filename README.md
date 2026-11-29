@@ -33,7 +33,7 @@
   <m i
 | 👤 Witloak | 🫥 Wi t
 
-| <img src="docs/before="320" do/atng" width="320" alt
+| <img src="docs/before="32do/atng" width="320" alt
 
 ## 🪄 The Spell
 
