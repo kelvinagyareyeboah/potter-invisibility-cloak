@@ -29,7 +29,7 @@
 ## 🎬 Demo
 
 <!-- with a real GIF: wa into ame, rai pea -->
-<di"center
+<di"cente
   <m idth="80%
 
 | 👤 Witloak | 🫥 With the c
