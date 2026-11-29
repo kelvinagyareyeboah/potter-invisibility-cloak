@@ -33,7 +33,7 @@
   <m idth="80%" />
 </div>
 
-| 👤 Witloak | 🫥 With the cloak |
+| 👤 Witloak | 🫥 With the clo
 |:---:|:---
 | <img src="docs/before.p="320" src="docs/after.png" width="320" alt="A 
 
