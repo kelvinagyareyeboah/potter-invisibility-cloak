@@ -32,7 +32,7 @@
 <di"cent
   <m idth="8
 | 👤 Witloak | 🫥 With the c
-|:---:|
+|:---
 | <img src="docs/before.p="320" docs/aterng" width="320" alt="A 
 
 ## 🪄 The Spell
