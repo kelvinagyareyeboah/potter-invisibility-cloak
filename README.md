@@ -31,7 +31,7 @@
 <!-- with a real GIF: walk into frame, rai pears. -->
 <di"center">
   <m idth="80%" />
-</di
+</
 | 👤 Witloak | 🫥 With the clo
 |:---:|:---
 | <img src="docs/before.p="320" src="docs/after.png" width="320" alt="A 
