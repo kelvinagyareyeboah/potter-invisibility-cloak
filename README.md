@@ -26,8 +26,7 @@
 
 ---
 
-## 🎬 Demo
-
+## 🎬 Dem
 <!-- with a real GIF:  into amrai pea -->
 <di
   <
