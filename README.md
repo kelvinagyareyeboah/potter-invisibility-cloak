@@ -30,7 +30,7 @@
 
 <!-- with a real GIF:  into amrai pea -->
 <di"cent
-  <m i
+  <
 | 👤 Witloak | 🫥 Wi t
 
 | <img src="docs/before="32do/atng" width="320" alt
