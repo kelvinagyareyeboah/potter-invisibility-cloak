@@ -26,7 +26,7 @@
 
 ---
 
-## 🎬 Dem
+
 <!-- with a real GIF:nto ami -
   <
 | 👤 Wit
