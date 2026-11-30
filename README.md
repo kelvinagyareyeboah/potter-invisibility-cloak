@@ -30,7 +30,7 @@
 <!-- with a real GIF:nto ami pea -->
 <
   <
-| 👤 Witloak
+| 👤 Witlo
 | <img src="docs/before="32do/atng" width="320" al
 ## 🪄 The Spell
 
