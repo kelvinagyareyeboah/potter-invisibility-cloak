@@ -28,7 +28,6 @@
 
 
 
-| 
 ## 🪄 The Spell
 
 No machine learning, no GPU, no green screen studio. The cloak works because the camera never moves, so the app can remember what is *behind* you.
