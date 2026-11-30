@@ -27,8 +27,7 @@
 ---
 
 
-<!-- with a real GIF:nto ami -
-  <
+
 | 
 ## 🪄 The Spell
 
