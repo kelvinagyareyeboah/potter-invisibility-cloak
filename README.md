@@ -28,7 +28,7 @@
 
 ## 🎬 Demo
 
-<!-- with a real GIF: wa into amrai pea -->
+<!-- with a real GIF:  into amrai pea -->
 <di"cent
   <m i
 | 👤 Witloak | 🫥 Wi t
