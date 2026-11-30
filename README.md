@@ -27,7 +27,7 @@
 ---
 
 ## 🎬 Dem
-<!-- with a real GIF:nto ami pea -->
+<!-- with a real GIF:nto ami pa -->
 <
   <
 | 👤 Witlo
