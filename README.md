@@ -27,7 +27,7 @@
 ---
 
 ## 🎬 Dem
-<!-- with a real GIF:  into ami pea -->
+<!-- with a real GIF:nto ami pea -->
 <
   <
 | 👤 Witloak | 🫥 W
