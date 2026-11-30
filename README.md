@@ -27,8 +27,7 @@
 ---
 
 ## 🎬 Dem
-<!-- with a real GIF:nto ami -->
-<
+<!-- with a real GIF:nto ami -
   <
 | 👤 Wit
 | <img src="docs/before="32do/atdth="320" al
