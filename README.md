@@ -30,7 +30,7 @@
 <!-- with a real GIF:nto ami -->
 <
   <
-| 👤 Witlo
+| 👤 Wit
 | <img src="docs/before="32do/atdth="320" al
 ## 🪄 The Spell
 
